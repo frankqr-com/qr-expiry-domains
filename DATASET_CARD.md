@@ -24,6 +24,8 @@ This dataset maps 45 verified dynamic QR code and URL-shortener redirect hosts a
 - **Maintainer:** [FrankQR](https://frankqr.com) (`hello@frankqr.com`)
 - **Canonical dataset page:** `https://frankqr.com/qr-expiry-domains/`
 - **Primary repository:** `https://github.com/frankqr-com/qr-expiry-domains`
+- **Zenodo DOI:** `10.5281/zenodo.25793460` (`https://doi.org/10.5281/zenodo.25793460`)
+- **Kaggle mirror:** `https://www.kaggle.com/datasets/pavelbelov26/qr-expiry-domains-45-verified-redirect-hosts`
 - **Reference guide:** `https://frankqr.com/do-qr-codes-expire/`
 - **Version:** `1.0.0` (`2026-12-30`; official provider sources checked `2026-12-22`)
 

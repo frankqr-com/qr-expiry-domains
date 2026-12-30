@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset or domain checker in research, print guides, or software, please cite it as below."
 title: "QR Expiry Domains: Verified Registry of Dynamic QR and Short-Link Redirect Hosts"
 version: 1.0.0
+doi: 10.5281/zenodo.25793460
 date-released: "2026-12-30"
 url: "https://frankqr.com/qr-expiry-domains/"
 repository-code: "https://github.com/frankqr-com/qr-expiry-domains"

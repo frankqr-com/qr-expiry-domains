@@ -8,6 +8,8 @@ Maintained by [FrankQR](https://frankqr.com) (`hello@frankqr.com`). Every provid
 - **Coverage:** 45 host rules across 23 providers (`data/domains.json` and `data/domains.csv`)
 - **License:** MIT
 - **Canonical page & live table:** [https://frankqr.com/qr-expiry-domains/](https://frankqr.com/qr-expiry-domains/)
+- **Zenodo DOI:** [10.5281/zenodo.25793460](https://doi.org/10.5281/zenodo.25793460)
+- **Mirrors:** [Hugging Face Datasets](https://huggingface.co/datasets/pavelbelov92/qr-expiry-domains) | [Kaggle Datasets](https://www.kaggle.com/datasets/pavelbelov26/qr-expiry-domains-45-verified-redirect-hosts)
 - **Related guide & live API:** [Do QR codes expire?](https://frankqr.com/do-qr-codes-expire/) | [Free REST & MCP API](https://frankqr.com/api/)
 
 ## Why this dataset exists

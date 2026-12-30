@@ -1,0 +1,46 @@
+domain,provider,category,risk,source_url,fact,checked_at
+qrco.de,QR Code Generator PRO (QRCG by Bitly),dynamic_qr,high,https://support.qr-code-generator.com/hc/en-us/articles/7664232533133-Why-did-a-QR-Code-or-link-bring-me-to-the-Help-Center,Its help center says dynamic codes made in the free trial are deactivated when it ends.,2026-12-22
+l.ead.me,QR Code Generator PRO (QRCG by Bitly),dynamic_qr,high,https://support.qr-code-generator.com/hc/en-us/articles/7664232533133-Why-did-a-QR-Code-or-link-bring-me-to-the-Help-Center,Its help center says dynamic codes made in the free trial are deactivated when it ends.,2026-12-22
+q-r.to,QR Code Generator PRO (QRCG by Bitly),dynamic_qr,high,https://support.qr-code-generator.com/hc/en-us/articles/7664232533133-Why-did-a-QR-Code-or-link-bring-me-to-the-Help-Center,Its help center says dynamic codes made in the free trial are deactivated when it ends.,2026-12-22
+qr1.be,QR TIGER,dynamic_qr,high,https://qrtiger.helpscoutdocs.com/article/141-how-do-i-know-if-my-qr-code-is-static-or-dynamic,Its help center says dynamic codes become invalid when the paid plan expires.,2026-12-22
+qr.io,QR.io,dynamic_qr,high,https://qr.codes/,Its help center says dynamic codes are paused when the free trial ends.,2026-12-22
+qr.link,QR.io,dynamic_qr,high,https://qr.codes/,Its help center says dynamic codes are paused when the free trial ends.,2026-12-22
+qr.codes,QR.io,dynamic_qr,high,https://qr.codes/,Its help center says dynamic codes are paused when the free trial ends.,2026-12-22
+qrcodes.pro,Uniqode (formerly Beaconstac),dynamic_qr,high,https://docs.uniqode.com/en/articles/5039457-setting-up-your-custom-domain,Its help center says dynamic codes stop when the trial or plan ends.,2026-12-22
+hov.to,Hovercode,dynamic_qr,high,https://hovercode.com/blog/custom-domains-for-more-reliable-dynamic-qr-codes/,It says codes beyond its free allowance pause if the paid plan is canceled.,2026-12-22
+scango.to,Hovercode,dynamic_qr,high,https://hovercode.com/blog/custom-domains-for-more-reliable-dynamic-qr-codes/,It says codes beyond its free allowance pause if the paid plan is canceled.,2026-12-22
+page.link,Google (Firebase Dynamic Links),url_shortener,high,https://firebase.google.com/support/dynamic-links-faq,"Google says all Firebase Dynamic Links stop working on January 11, 2027.",2026-12-22
+qr-codes.io,"The QR Code Generator (TQRCG, run by Uniqode)",dynamic_qr,medium,https://qr-codes.io/,Third-party redirect host operated by TQRCG (Uniqode).,2026-12-22
+me-qr.com,ME-QR,dynamic_qr,medium,https://me-qr.com/,"It says its codes have no expiration time, but scans on the free plan may show ads.",2026-12-22
+flowcode.com,Flowcode,dynamic_qr,medium,https://help.flowcode.com/en/articles/6927425-white-label-overview-faq,Third-party redirect host operated by Flowcode.,2026-12-22
+flow.page,Flowcode,dynamic_qr,medium,https://help.flowcode.com/en/articles/6927425-white-label-overview-faq,Third-party redirect host operated by Flowcode.,2026-12-22
+flowto.it,Flowcode,dynamic_qr,medium,https://help.flowcode.com/en/articles/6927425-white-label-overview-faq,Third-party redirect host operated by Flowcode.,2026-12-22
+flow2.it,Flowcode,dynamic_qr,medium,https://help.flowcode.com/en/articles/6927425-white-label-overview-faq,Third-party redirect host operated by Flowcode.,2026-12-22
+qrs.ly,QRStuff,dynamic_qr,medium,https://www.qrstuff.com/url-shortener,Third-party redirect host operated by QRStuff.,2026-12-22
+scnv.io,Scanova,dynamic_qr,medium,https://support.scanova.io/hc/en-us/articles/38649069650201-Custom-Short-URL,Third-party redirect host operated by Scanova.,2026-12-22
+qrcc.me,QRCodeChimp,dynamic_qr,medium,https://www.qrcodechimp.com/qr-code-white-label-with-qrcodechimp-the-complete-guide/,Third-party redirect host operated by QRCodeChimp.,2026-12-22
+linko.page,QRCodeChimp,dynamic_qr,medium,https://www.qrcodechimp.com/qr-code-white-label-with-qrcodechimp-the-complete-guide/,Third-party redirect host operated by QRCodeChimp.,2026-12-22
+qrfy.io,QRFY,dynamic_qr,medium,https://qrfy.io/,Third-party redirect host operated by QRFY.,2026-12-22
+qrd.by,QR Planet,dynamic_qr,medium,https://qrplanet.com/help/article/what-is-a-shortened-vanity-url-in-a-qr-code,Third-party redirect host operated by QR Planet.,2026-12-22
+qr.vc,QR Planet,dynamic_qr,medium,https://qrplanet.com/help/article/what-is-a-shortened-vanity-url-in-a-qr-code,Third-party redirect host operated by QR Planet.,2026-12-22
+uqr.to,QRCodeKIT,dynamic_qr,medium,https://qrcodekit.com/report-abuse/,Third-party redirect host operated by QRCodeKIT.,2026-12-22
+qrkit.co,QRCodeKIT,dynamic_qr,medium,https://qrcodekit.com/report-abuse/,Third-party redirect host operated by QRCodeKIT.,2026-12-22
+qr2.mobi,QRCodeKIT,dynamic_qr,medium,https://qrcodekit.com/report-abuse/,Third-party redirect host operated by QRCodeKIT.,2026-12-22
+qrly.me,QRCodeKIT,dynamic_qr,medium,https://qrcodekit.com/report-abuse/,Third-party redirect host operated by QRCodeKIT.,2026-12-22
+qr2.info,QRCodeKIT,dynamic_qr,medium,https://qrcodekit.com/report-abuse/,Third-party redirect host operated by QRCodeKIT.,2026-12-22
+qrto.mobi,QRCodeKIT,dynamic_qr,medium,https://qrcodekit.com/report-abuse/,Third-party redirect host operated by QRCodeKIT.,2026-12-22
+qrbridge.me,QRCodeKIT,dynamic_qr,medium,https://qrcodekit.com/report-abuse/,Third-party redirect host operated by QRCodeKIT.,2026-12-22
+qrbridge.co,QRCodeKIT,dynamic_qr,medium,https://qrcodekit.com/report-abuse/,Third-party redirect host operated by QRCodeKIT.,2026-12-22
+checkd.info,QRCodeKIT,dynamic_qr,medium,https://qrcodekit.com/report-abuse/,Third-party redirect host operated by QRCodeKIT.,2026-12-22
+checkthe.info,QRCodeKIT,dynamic_qr,medium,https://qrcodekit.com/report-abuse/,Third-party redirect host operated by QRCodeKIT.,2026-12-22
+opn.to,Unitag,dynamic_qr,medium,https://www.unitag.io/short-domains,Third-party redirect host operated by Unitag.,2026-12-22
+eqrco.de,Unitag,dynamic_qr,medium,https://www.unitag.io/short-domains,Third-party redirect host operated by Unitag.,2026-12-22
+eqrcode.co,Unitag,dynamic_qr,medium,https://www.unitag.io/short-domains,Third-party redirect host operated by Unitag.,2026-12-22
+qrcode.link,Unitag,dynamic_qr,medium,https://www.unitag.io/short-domains,Third-party redirect host operated by Unitag.,2026-12-22
+bit.ly,Bitly,url_shortener,medium,https://bitly.com/,Third-party URL shortener operated by Bitly.,2026-12-22
+tinyurl.com,TinyURL,url_shortener,medium,https://tinyurl.com/,Third-party URL shortener operated by TinyURL.,2026-12-22
+rebrand.ly,Rebrandly,url_shortener,medium,https://www.rebrandly.com/,Third-party URL shortener operated by Rebrandly.,2026-12-22
+cutt.ly,Cuttly,url_shortener,medium,https://cutt.ly/,Third-party URL shortener operated by Cuttly.,2026-12-22
+t.co,X (Twitter),url_shortener,medium,https://help.x.com/en/using-x/url-shortener,Third-party URL shortener operated by X.,2026-12-22
+goo.gl,Google (goo.gl),url_shortener,medium,https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/,Google switched off inactive goo.gl links in August 2025 and says the others keep working. Google Maps share links (maps.app.goo.gl and goo.gl/maps) are excluded and remain active.,2026-12-22
+frankqr.com/r/,FrankQR (Dataset Maintainer),dynamic_qr,low,https://frankqr.com/pricing/,Editable redirect path with one-time payment and no recurring subscription; still depends on FrankQR running the redirect. Static FrankQR codes encode the destination directly without frankqr.com/r/.,2026-12-30

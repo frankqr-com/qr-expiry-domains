@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "1.0.0",
+  "name": "qr-expiry-domains",
+  "description": "Verified list of dynamic QR code and URL-shortener redirect domains whose printed QR codes can stop working if a trial expires, a subscription lapses, or a redirect service shuts down.",
+  "updated_at": "2026-12-30",
+  "sources_checked_at": "2026-12-22",
+  "license": "MIT",
+  "maintainer": {
+    "name": "FrankQR",
+    "url": "https://frankqr.com",
+    "contact": "hello@frankqr.com"
+  },
+  "methodology": "Every entry cites an official provider page confirming ownership of the domain. risk='high' means the provider's own documentation states codes deactivate or pause after a trial or paid plan ends (or the service has an announced shutdown date). risk='medium' means the printed code depends on a third-party redirect domain, without a documented trial-expiry deactivation policy found at check time. risk='low' applies to documented non-subscription redirects that still depend on a host staying online. Unlisted domains must be treated as 'unknown', not 'safe'.",
+  "entries": [
+    {
+      "hosts": ["qrco.de", "l.ead.me", "q-r.to"],
+      "provider": "QR Code Generator PRO (QRCG by Bitly)",
+      "category": "dynamic_qr",
+      "risk": "high",
+      "source": "https://support.qr-code-generator.com/hc/en-us/articles/7664232533133-Why-did-a-QR-Code-or-link-bring-me-to-the-Help-Center",
+      "fact": "Its help center says dynamic codes made in the free trial are deactivated when it ends.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["qr1.be"],
+      "provider": "QR TIGER",
+      "category": "dynamic_qr",
+      "risk": "high",
+      "source": "https://qrtiger.helpscoutdocs.com/article/141-how-do-i-know-if-my-qr-code-is-static-or-dynamic",
+      "fact": "Its help center says dynamic codes become invalid when the paid plan expires.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["qr.io", "qr.link", "qr.codes"],
+      "provider": "QR.io",
+      "category": "dynamic_qr",
+      "risk": "high",
+      "source": "https://qr.codes/",
+      "fact": "Its help center says dynamic codes are paused when the free trial ends.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["qrcodes.pro"],
+      "provider": "Uniqode (formerly Beaconstac)",
+      "category": "dynamic_qr",
+      "risk": "high",
+      "source": "https://docs.uniqode.com/en/articles/5039457-setting-up-your-custom-domain",
+      "fact": "Its help center says dynamic codes stop when the trial or plan ends.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["hov.to", "scango.to"],
+      "provider": "Hovercode",
+      "category": "dynamic_qr",
+      "risk": "high",
+      "source": "https://hovercode.com/blog/custom-domains-for-more-reliable-dynamic-qr-codes/",
+      "fact": "It says codes beyond its free allowance pause if the paid plan is canceled.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["page.link"],
+      "provider": "Google (Firebase Dynamic Links)",
+      "category": "url_shortener",
+      "risk": "high",
+      "source": "https://firebase.google.com/support/dynamic-links-faq",
+      "fact": "Google says all Firebase Dynamic Links stop working on January 11, 2027.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["qr-codes.io"],
+      "provider": "The QR Code Generator (TQRCG, run by Uniqode)",
+      "category": "dynamic_qr",
+      "risk": "medium",
+      "source": "https://qr-codes.io/",
+      "fact": "Third-party redirect host operated by TQRCG (Uniqode).",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["me-qr.com"],
+      "provider": "ME-QR",
+      "category": "dynamic_qr",
+      "risk": "medium",
+      "source": "https://me-qr.com/",
+      "fact": "It says its codes have no expiration time, but scans on the free plan may show ads.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["flowcode.com", "flow.page", "flowto.it", "flow2.it"],
+      "provider": "Flowcode",
+      "category": "dynamic_qr",
+      "risk": "medium",
+      "source": "https://help.flowcode.com/en/articles/6927425-white-label-overview-faq",
+      "fact": "Third-party redirect host operated by Flowcode.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["qrs.ly"],
+      "provider": "QRStuff",
+      "category": "dynamic_qr",
+      "risk": "medium",
+      "source": "https://www.qrstuff.com/url-shortener",
+      "fact": "Third-party redirect host operated by QRStuff.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["scnv.io"],
+      "provider": "Scanova",
+      "category": "dynamic_qr",
+      "risk": "medium",
+      "source": "https://support.scanova.io/hc/en-us/articles/38649069650201-Custom-Short-URL",
+      "fact": "Third-party redirect host operated by Scanova.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["qrcc.me", "linko.page"],
+      "provider": "QRCodeChimp",
+      "category": "dynamic_qr",
+      "risk": "medium",
+      "source": "https://www.qrcodechimp.com/qr-code-white-label-with-qrcodechimp-the-complete-guide/",
+      "fact": "Third-party redirect host operated by QRCodeChimp.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["qrfy.io"],
+      "provider": "QRFY",
+      "category": "dynamic_qr",
+      "risk": "medium",
+      "source": "https://qrfy.io/",
+      "fact": "Third-party redirect host operated by QRFY.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["qrd.by", "qr.vc"],
+      "provider": "QR Planet",
+      "category": "dynamic_qr",
+      "risk": "medium",
+      "source": "https://qrplanet.com/help/article/what-is-a-shortened-vanity-url-in-a-qr-code",
+      "fact": "Third-party redirect host operated by QR Planet.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": [
+        "uqr.to",
+        "qrkit.co",
+        "qr2.mobi",
+        "qrly.me",
+        "qr2.info",
+        "qrto.mobi",
+        "qrbridge.me",
+        "qrbridge.co",
+        "checkd.info",
+        "checkthe.info"
+      ],
+      "provider": "QRCodeKIT",
+      "category": "dynamic_qr",
+      "risk": "medium",
+      "source": "https://qrcodekit.com/report-abuse/",
+      "fact": "Third-party redirect host operated by QRCodeKIT.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["opn.to", "eqrco.de", "eqrcode.co", "qrcode.link"],
+      "provider": "Unitag",
+      "category": "dynamic_qr",
+      "risk": "medium",
+      "source": "https://www.unitag.io/short-domains",
+      "fact": "Third-party redirect host operated by Unitag.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["bit.ly"],
+      "provider": "Bitly",
+      "category": "url_shortener",
+      "risk": "medium",
+      "source": "https://bitly.com/",
+      "fact": "Third-party URL shortener operated by Bitly.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["tinyurl.com"],
+      "provider": "TinyURL",
+      "category": "url_shortener",
+      "risk": "medium",
+      "source": "https://tinyurl.com/",
+      "fact": "Third-party URL shortener operated by TinyURL.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["rebrand.ly"],
+      "provider": "Rebrandly",
+      "category": "url_shortener",
+      "risk": "medium",
+      "source": "https://www.rebrandly.com/",
+      "fact": "Third-party URL shortener operated by Rebrandly.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["cutt.ly"],
+      "provider": "Cuttly",
+      "category": "url_shortener",
+      "risk": "medium",
+      "source": "https://cutt.ly/",
+      "fact": "Third-party URL shortener operated by Cuttly.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["t.co"],
+      "provider": "X (Twitter)",
+      "category": "url_shortener",
+      "risk": "medium",
+      "source": "https://help.x.com/en/using-x/url-shortener",
+      "fact": "Third-party URL shortener operated by X.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["goo.gl"],
+      "provider": "Google (goo.gl)",
+      "category": "url_shortener",
+      "risk": "medium",
+      "source": "https://developers.googleblog.com/en/google-url-shortener-links-will-no-longer-be-available/",
+      "fact": "Google switched off inactive goo.gl links in August 2025 and says the others keep working. Google Maps share links (maps.app.goo.gl and goo.gl/maps) are excluded and remain active.",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "hosts": ["frankqr.com/r/"],
+      "provider": "FrankQR (Dataset Maintainer)",
+      "category": "dynamic_qr",
+      "risk": "low",
+      "source": "https://frankqr.com/pricing/",
+      "fact": "Editable redirect path with one-time payment and no recurring subscription; still depends on FrankQR running the redirect. Static FrankQR codes encode the destination directly without frankqr.com/r/.",
+      "checked_at": "2026-12-30"
+    }
+  ]
+}

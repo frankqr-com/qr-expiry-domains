@@ -1,0 +1,50 @@
+{
+  "name": "qr-expiry-domains",
+  "version": "1.0.0",
+  "description": "Open, source-verified dataset and zero-dependency checker for dynamic QR code and URL-shortener redirect domains that can expire after print.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    },
+    "./domains.json": "./data/domains.json",
+    "./domains.csv": "./data/domains.csv"
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "data/domains.json",
+    "data/domains.csv",
+    "README.md",
+    "LICENSE",
+    "CITATION.cff"
+  ],
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "qr-code",
+    "qr-expiry",
+    "dynamic-qr",
+    "url-shortener",
+    "redirect-domains",
+    "print-preflight",
+    "dataset"
+  ],
+  "author": "FrankQR <hello@frankqr.com> (https://frankqr.com)",
+  "license": "MIT",
+  "homepage": "https://frankqr.com/qr-expiry-domains/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frankqr-com/qr-expiry-domains.git"
+  },
+  "bugs": {
+    "url": "https://github.com/frankqr-com/qr-expiry-domains/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
